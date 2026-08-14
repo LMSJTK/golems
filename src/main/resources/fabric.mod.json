@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "golems",
+	"version": "${version}",
+	"name": "Golems",
+	"description": "Adds golems that do more than punch: wooden golems plant saplings and flowers, emerald golems trade, obsidian golems side with the undead against villagers, and golden golems drop nuggets over time.",
+	"authors": [
+		"jtkindle"
+	],
+	"contact": {
+		"repo": "https://github.com/LMSJTK/golems"
+	},
+	"license": "MIT",
+	"icon": "assets/golems/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.golems.GolemsMod"
+		],
+		"client": [
+			"com.golems.client.GolemsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.9",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

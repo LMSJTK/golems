@@ -1,0 +1,17 @@
+{
+	"itemGroup.golems.golems": "Golems",
+
+	"entity.golems.wooden_golem": "Wooden Golem",
+	"entity.golems.emerald_golem": "Emerald Golem",
+	"entity.golems.obsidian_golem": "Obsidian Golem",
+	"entity.golems.golden_golem": "Golden Golem",
+	"entity.golems.diamond_golem": "Diamond Golem",
+	"entity.golems.lapis_golem": "Lapis Golem",
+
+	"item.golems.wooden_golem_spawn_egg": "Wooden Golem Spawn Egg",
+	"item.golems.emerald_golem_spawn_egg": "Emerald Golem Spawn Egg",
+	"item.golems.obsidian_golem_spawn_egg": "Obsidian Golem Spawn Egg",
+	"item.golems.golden_golem_spawn_egg": "Golden Golem Spawn Egg",
+	"item.golems.diamond_golem_spawn_egg": "Diamond Golem Spawn Egg",
+	"item.golems.lapis_golem_spawn_egg": "Lapis Golem Spawn Egg"
+}
